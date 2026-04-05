@@ -33,7 +33,7 @@ const App = () => {
                 <path d="M4 6L20 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
             </svg>
             <div className="player m-auto my-6">
-                <iframe id='player' style={{ width: '100%', height: '200px', overflow: 'hidden', borderRadius: '2rem', boxShadow: '0px 2px 5px gray' }} src="https://www.youtube.com/embed/dZlQLZirG2c" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen;" allowFullScreen></iframe>
+                <iframe id='player' style={{ width: '100%', height: '200px', overflow: 'hidden', boxShadow: '0px 2px 5px gray' }} src="https://www.youtube.com/embed/dZlQLZirG2c" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen;" allowFullScreen></iframe>
             </div>
             <SearchBox runSearch={runSearch} />
             <p class="m-auto mt-1 mb-2 text-blue-600"><a href="https://youtube.com" target="blank">Open Youtube</a></p>
