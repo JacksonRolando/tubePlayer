@@ -8,7 +8,7 @@ A distraction-free YouTube player. Paste a video link or search, and watch in a 
 
 ## Features
 
-- **Paste a link or search** from one box — full URLs, `youtu.be` links, embeds and bare video IDs all work.
+- **Paste a link or search** from one box — full URLs, `youtu.be` links, and embeds work.
 - **Clean player** — a single embedded YouTube player, no sidebar or recommended videos.
 - **Lightweight results list** with thumbnails, titles and channel names; pick one and it starts playing.
 - **Installable PWA** — add it to your home screen or desktop for a standalone window.
